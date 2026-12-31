@@ -1,0 +1,8 @@
+[package]
+name = "rust-physics-2d-portfolio"
+version = "0.1.0"
+edition = "2021"
+description = "Interactive 2D Physics Simulations Suite built in Rust with Macroquad"
+
+[dependencies]
+macroquad = "0.4"
